@@ -1,0 +1,13 @@
+2025-11-24 12:50:19.504 UTC [71277] LOG:  starting PostgreSQL 16.10 (Ubuntu 16.10-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, 64-bit
+2025-11-24 12:50:19.504 UTC [71277] LOG:  could not bind IPv6 address "::1": Address already in use
+2025-11-24 12:50:19.504 UTC [71277] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2025-11-24 12:50:19.504 UTC [71277] LOG:  could not bind IPv4 address "127.0.0.1": Address already in use
+2025-11-24 12:50:19.504 UTC [71277] HINT:  Is another postmaster already running on port 5432? If not, wait a few seconds and retry.
+2025-11-24 12:50:19.504 UTC [71277] WARNING:  could not create listen socket for "localhost"
+2025-11-24 12:50:19.504 UTC [71277] FATAL:  could not create any TCP/IP sockets
+2025-11-24 12:50:19.506 UTC [71277] LOG:  database system is shut down
+2025-11-24 12:54:18.796 UTC [73001] LOG:  starting PostgreSQL 16.10 (Ubuntu 16.10-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, 64-bit
+2025-11-24 12:54:18.796 UTC [73001] LOG:  listening on IPv6 address "::1", port 5433
+2025-11-24 12:54:18.796 UTC [73001] LOG:  listening on IPv4 address "127.0.0.1", port 5433
+2025-11-24 12:54:18.798 UTC [73001] FATAL:  could not create lock file "/var/run/postgresql/.s.PGSQL.5433.lock": Permission denied
+2025-11-24 12:54:18.801 UTC [73001] LOG:  database system is shut down
